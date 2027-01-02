@@ -85,7 +85,7 @@
     "@changesets/cli": "3.2.0",
     "@playwright/test": "1.66.1",
     "@types/common-tags": "1.8.4",
-    "@types/node": "22.20.8",
+    "@types/node": "24.19.5",
     "@vitest/coverage-v8": "5.1.2",
     "@wkovacs64/oxlint-config": "0.5.1",
     "bundlewatch": "1.2.0",
@@ -106,7 +106,7 @@
     "vitest": "5.1.2"
   },
   "engines": {
-    "node": ">= 22.12.0"
+    "node": ">= 24.0.0"
   },
   "packageManager": "pnpm@12.31.0"
 }
