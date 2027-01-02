@@ -1,5 +1,11 @@
 # Change Log
 
+## 17.0.0
+
+### Major Changes
+
+- [#653](https://github.com/wKovacs64/hibp/pull/653) [`69598c3`](https://github.com/wKovacs64/hibp/commit/69598c3e221799c33187a619ea0a6d747d641726) Thanks [@wKovacs64](https://github.com/wKovacs64)! - Drop support for Node.js 22, which is nearing [end-of-life](https://nodejs.org/en/about/previous-releases). The minimum Node.js version is now 24.0.0. Upgrade Node.js, or keep using hibp 16.x if you can't.
+
 ## 16.0.1
 
 ### Patch Changes
